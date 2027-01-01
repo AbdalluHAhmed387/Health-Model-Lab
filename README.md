@@ -2,7 +2,19 @@
 
 **[Try the live demo](https://health-model-lab.abdalluh-ahm-8096.chatgpt.site/)** · [Heart survey](https://health-model-lab.abdalluh-ahm-8096.chatgpt.site/heart.html) · [Test results](https://github.com/AbdalluHAhmed387/Health-Model-Lab/actions)
 
-A full-stack machine learning portfolio project. Two LightGBM models learn a synthetic simulator's seven labels and length of stay. A separate ensemble classifies self-reported heart attack history in a survey. This is an educational demo for fictional inputs.
+Try changing the blood sugar reading in the simulator, then run it again. You can see how the predicted label and estimated hospital stay change, and which inputs mattered most. Choose **شرح بالعربي** for explanations in Egyptian Arabic.
+
+I built the simulator using 30,000 fictional records I generated in Python. The generator picks a condition first, then draws measurements for that condition. That makes it possible to test how well a model learns the rules I wrote, including what happens when I change those rules.
+
+The heart survey uses a different source. It classifies whether someone reported a previous heart attack in the 2022 BRFSS survey. Neither experiment is suitable for medical decisions. Use fictional inputs only.
+
+## Results
+
+| Task | Held-out result | What to keep in mind |
+|---|---|---|
+| Seven simulated conditions | 88.09% accuracy, 82.60% macro F1 | Accuracy fell to 84.35% when the simulated groups overlapped more. |
+| Simulated hospital stay | 1.55 days mean absolute error | Predicting the same median stay for everyone gave 1.83 days. |
+| Heart attack history | 0.884 ROC AUC, 51.08% recall | The model missed almost half of the positive responses in held-out states. |
 
 ![Interactive simulation and explanation](preview-1360.png)
 
@@ -22,7 +34,7 @@ Open http://127.0.0.1:8746/ and choose **شرح بالعربي** for Egyptian Ar
 - FastAPI serves the frontend, validates inputs and exposes OpenAPI documentation at /docs. Lightweight SQLite databases store aggregate counters and marginal histograms, without individual profiles.
 - **Web edition** uses export_web.py to convert the fitted trees for local browser inference. Run python export_web.py ../static-demo after installing dev.txt, then python -m http.server 8747 --bind 127.0.0.1 --directory ../static-demo. It requires no Python service after export. Counters and drift bins remain in this browser. The model parameters are downloadable by anyone with access to this edition. The CSV reader supports the supplied template and simple comma-separated fields.
 - **Parity** uses parity.py against the local static edition. On 30 seeded profiles, the maximum absolute difference in model outputs and SHAP terms versus Python was below 1e-12.
-- **Local checks** passed 19 tests and Chromium browser flows at widths 390 and 1360 for both editions. The hosted CI workflow and Docker build remain unverified.
+- **Local checks** passed 19 tests and Chromium browser flows at widths 390 and 1360 for both editions. The Docker build has not been tested locally.
 
 ## MLflow and input monitoring
 
@@ -30,7 +42,6 @@ Install dev.txt. Run python tracking.py to populate a fresh local MLflow file st
 
 The Monitoring tab compares manually submitted simulator profiles against reference.json from 19,200 training examples. Run python reference.py to rebuild it. Population stability index uses training quintile bins or binary buckets with half-count smoothing. No scores appear below 100 submissions. A PSI of 0.20 triggers a review indicator by design. The cumulative histogram has no time window. This detects shifts in submitted inputs, not accuracy changes. The heart survey tracks usage only. Neither task collects real outcomes. Automatic examples do not increment simulator histograms.
 
-## Reproducibility and limitations
 
 ## Synthetic lab
 [Healthcare Risk Factors Dataset](https://www.kaggle.com/datasets/abdallaahmed77/healthcare-risk-factors-dataset) by abdallaahmed77. The adapted generator reproduces every published value and missing cell with seed 42 and round-trip float parsing. The simulator selects a label first and then draws measurements and length of stay from label-dependent distributions. This is a test of learned simulation rules only. Never use these outputs for diagnosis or treatment.
@@ -66,11 +77,11 @@ With the server running and dev dependencies plus Chrome installed:
     python -m unittest -v test_api test_model test_lab
     python browser_test.py
 
-Local checks passed 19 tests and both browser widths. Docker and hosted CI were not run.
+
 
 ## Heart survey model
 
-The survey model classifies the self-reported history field HadHeartAttack. It is an educational experiment using synthetic profiles. It has no prospective or clinical validation. The score is not a forecast of future heart attacks.
+The target is the survey response `HadHeartAttack`. The score does not forecast future events.
 
 ## Heart survey setup
 
