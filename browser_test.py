@@ -1,0 +1,68 @@
+from playwright.sync_api import sync_playwright
+import os
+with sync_playwright() as p:
+    browser=p.chromium.launch(channel=os.getenv('BROWSER','chrome'))
+    for width in [1360,390]:
+        page=browser.new_page(viewport={'width':width,'height':940})
+        errors=[]
+        page.on('pageerror',lambda e:errors.append(str(e)))
+        page.goto(os.getenv('TEST_URL','http://127.0.0.1:8746/'))
+        page.wait_for_selector('#pred h2',timeout=6000)
+        if os.getenv('CAPTURE'): page.screenshot(path='preview-'+str(width)+'.png',full_page=True)
+        original=page.locator('#pred h2').first.inner_text()
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+        page.click('#importance .hint')
+        assert 'automatically' in page.inner_text('#guide')
+        page.click('#guide button')
+        page.click('#next')
+        page.wait_for_selector('#pred h2')
+        assert original!=page.locator('#pred h2').first.inner_text()
+        page.select_option('#task','stay')
+        assert 'estimated stay' in page.inner_text('#unit')
+        page.select_option('#task','condition')
+        page.click('#language')
+        assert 'تأثير السكر' in page.inner_text('#importance') or 'السكر' in page.inner_text('#entry')
+        page.click('#caption7 + span button')
+        assert '٣ شهور' in page.inner_text('#guide')
+        page.click('#guide button')
+        page.click('#technical')
+        assert 'TreeSHAP' in page.inner_text('#unit')
+        page.click('#technical')
+        page.click('#language')
+        page.fill('#f0','52')
+        assert not page.locator('#pred h2').count()
+        page.click('#sim .primary')
+        page.wait_for_selector('#pred h2')
+        page.get_by_text('Analytics',exact=True).click()
+        page.select_option('#variable','Glucose')
+        assert page.locator('#bars .bar').count()==7
+        page.get_by_text('Models',exact=True).click()
+        page.select_option('#actual','Diabetes')
+        assert 'Diabetes' in page.inner_text('#confusion')
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+        page.get_by_text('Monitoring',exact=True).click()
+        page.wait_for_selector('#drift h3')
+        page.locator('header a').click()
+        page.wait_for_selector('.meter',timeout=6000)
+        assert 'No' in page.inner_text('#result')
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+        page.click('#example')
+        page.wait_for_function("document.querySelector('#result').innerText.includes('Yes')",timeout=4000)
+        page.click('#HadStroke')
+        assert not page.locator('.meter').count()
+        page.click('#run')
+        page.wait_for_selector('.meter')
+        page.get_by_text('Batch CSV').click()
+        page.set_input_files('input[type=file]','web/example.csv')
+        with page.expect_download(timeout=5000) as download:
+            page.click('#upload button')
+        assert len(download.value.path().read_text().splitlines())==3
+        page.get_by_text('Model report').click()
+        page.wait_for_selector('table')
+        assert not errors,errors
+        print(width,'passed')
+        page.close()
+    browser.close()
+
+
+

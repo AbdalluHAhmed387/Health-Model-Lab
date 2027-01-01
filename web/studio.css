@@ -1,0 +1,38 @@
+body{background:#f3f6fb;color:#122542;font:15px/1.5 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+.wrap{width:min(1190px,93%)}header{border-color:#dee6ef}header .wrap{min-height:78px}strong{font-size:23px;letter-spacing:-1px;color:#0f2345}header a{color:#194db0}nav button{border-radius:9px;color:#4a5c74}.active,button:hover,a:hover{background:#ecf2ff;color:#124dc1}
+h1{margin-top:32px;font-size:clamp(32px,3vw,42px);font-weight:650;letter-spacing:-1.8px}
+p,footer{color:#526580}main>p{margin-top:5px}.layout{grid-template-columns:1.07fr 1fr;align-items:start;gap:24px}
+article,form,.dark{border-color:#dee5f0;border-radius:19px;padding:26px 29px;box-shadow:0 5px 15px #19376504}
+h2{font-size:21px}h3,#sim h3{font:600 16px "Segoe UI",sans-serif;letter-spacing:-.3px;text-transform:none;color:#1b365c;margin:20px 0 14px;border-color:#e5ebf2}
+#entry .grid{gap:15px 16px}#entry label,label{color:#40536d;font-weight:500}
+input,select,#entry input,#entry select{border-color:#d8e1ee;background:#f9fbfe;color:#172f53;border-radius:9px;font-weight:600;padding:11px;font-size:15px}
+button,a{color:#1854bb}button{border-radius:8px}#next,#example{background:#eef4ff;padding:10px 14px;font-size:13px}
+.primary{background:#185bd6;color:white;margin-top:25px;box-shadow:0 5px 12px #175cdf22}.primary:hover{background:#1144b0}
+.dark{background:linear-gradient(120deg,#0f2451,#123779 72%,#104797);overflow:hidden;isolation:isolate;padding:30px}
+.dark .wave{width:100%;right:0;opacity:.55;top:0;z-index:-1;pointer-events:none}
+.dark small{font:500 14px "Segoe UI",sans-serif;letter-spacing:.1px;color:#d4e8ff}
+.estimate{display:grid;grid-template-columns:1fr 1fr;color:#d9e9ff;font-size:13px}
+.estimate>div+div{border-left:1px solid #ffffff38;padding-left:26px}
+#pred h2{font-size:clamp(26px,2.65vw,38px);font-weight:600;color:white;margin:4px 0;letter-spacing:-1.3px}
+#pred b{color:#fff}#spectrum{display:flex;gap:3px;height:12px;margin:30px 0 17px;border-radius:8px;overflow:hidden}
+#spectrum button{min-width:3px;padding:0;border-radius:0}#legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 25px}
+#legend button{padding:4px 0;display:flex;align-items:center;color:#ebf3ff;font-size:13px;font-weight:400}
+#legend button:hover{background:transparent}#legend b{margin-left:auto;font-weight:600}
+#legend i{width:8px;height:8px;border-radius:50%;margin-right:8px}.bar{background:#e9eff8}.metric,td,th,.flag{background:#f1f5fc}.flag input:checked{background:#185bd6}
+:focus-visible{outline:3px solid #40ade8;outline-offset:2px}#next:hover,#example:hover{background:#dde9ff}
+#importance .bar{height:7px}#importance .line b{font-weight:600}
+@media(max-width:920px){.layout{grid-template-columns:1fr}nav button{padding:8px 10px}form,article,.dark{padding:19px}#pred h2{font-size:28px}}
+@media(max-width:600px){nav{gap:0}nav button{font-size:12px;padding:9px 6px}strong{font-size:18px;gap:6px}header a{font-size:12px}h1{margin-top:23px}h2{font-size:18px}#next{padding:8px}#pred h2{font-size:21px;letter-spacing:-.8px}.estimate>div+div{padding-left:11px}#legend{gap:4px 12px}#legend button{font-size:11px}#legend i{margin-right:4px}.estimate{font-size:11px}.dark small{font-size:12px}#sim .primary{position:static}#entry .grid{gap:12px}#sim h3{margin-top:14px}}
+.hint{font-size:11px;border-radius:50%;width:17px;height:17px;padding:0;margin-inline-start:5px;background:#e5efff;color:#1b54af;vertical-align:middle}
+.hint:hover,.hint:focus{background:#175bd6;color:#fff}.caption{display:flex;align-items:center}.caption label{line-height:1.25}
+#guide{width:min(90%,410px);border:0;border-radius:19px;padding:28px;color:#122542}#guide::backdrop{background:#10234980}
+#guide bdi{color:#365f9a}.technical{display:flex;align-items:center;gap:6px;margin-top:12px;font-size:13px}.technical input{width:16px;margin:0;accent-color:#185bd6}
+#importance b{font-size:12px;white-space:nowrap}#importance .line{gap:6px}
+.intro{align-items:baseline}#language{background:#e2ecff;padding:9px 15px}
+#simNote,.note{font-size:13px}.note{margin-top:12px;color:#e4efff}
+.layout[dir=rtl] :is(h2,h3,small){letter-spacing:0}.layout[dir=rtl] .estimate>div+div{border:0;padding:0;border-right:1px solid #ffffff38;padding-right:12px}
+.layout[dir=rtl] #legend b{margin-left:0;margin-right:auto}.layout[dir=rtl] #legend i{margin-right:0;margin-left:5px}
+.layout[dir=rtl] #legend button{font-size:12px}
+#sim h3{margin:13px 0 9px;padding-top:12px}
+#entry .grid{gap:10px 14px}#entry input,#entry select{padding:9px}
+@media(max-width:640px){.hint{width:21px;height:21px}#language{padding:7px;font-size:12px}.intro h1{font-size:25px}.caption{min-height:34px}#legend{gap:5px 9px}.layout[dir=rtl] #legend button{font-size:11px}#legend button{text-align:start}#pred h2{font-size:20px}}

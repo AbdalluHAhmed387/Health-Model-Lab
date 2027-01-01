@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Health Model Lab — Heart survey lab</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="studio.css"><script src="brand.js" defer></script>
+<header><div class="wrap"><a href="/" aria-label="Simulator home"><strong id="brand"></strong></a>
+<nav><button class="active">Workspace</button><button>Batch CSV</button><button>Model report</button></nav><a href="/docs">API ↗</a></div></header>
+<main class="wrap">
+
+<h1>Heart health survey</h1>
+<p>Explore how a model classifies a reported history of heart attack. Use synthetic data only.</p>
+<div id="error" role="alert"></div>
+<section class="layout">
+<form><div class="line"><h2>Survey profile</h2><button type="button" id="example">Switch example ↻</button></div>
+<div id="inputs" class="grid"></div>
+<h3>Reported conditions</h3><div id="flags" class="grid"></div>
+<button class="primary" id="run">Run classification &nbsp; →</button></form>
+<aside aria-live="polite"><div class="dark">
+<svg class="wave" viewBox="0 0 440 145" aria-hidden="true"></svg>
+<div class="line"><b>Model output</b><small id="status">DEMO</small></div>
+<div id="result"></div></div>
+<article><h2>What changed the score?</h2><p>Each bar compares this example with one field changed to the most common answer. A plus sign means the original answer raised the score.</p><div id="effects"></div></article>
+</aside></section>
+<section hidden><article><h2>Classify a CSV file</h2><p>Keep the template headers and category names. Use 1–1,000 rows, UTF-8, up to 256 KB. Output rows follow the input order.</p>
+<a href="example.csv" download>Download example CSV ↓</a>
+<form id="upload"><input type="file" accept=".csv" required aria-label="Choose CSV"><button class="primary">Download results ↓</button></form><div id="notice" role="status"></div></article></section>
+<section hidden><article id="report"></article></section>
+<footer>Educational use only. This model cannot diagnose a condition or estimate future risk. Only aggregate usage counts are saved.</footer>
+</main><script src="app.js"></script></html>
+
+

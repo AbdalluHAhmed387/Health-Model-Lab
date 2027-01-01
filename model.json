@@ -1,0 +1,175 @@
+{
+  "name": "Ensemble",
+  "terms": {
+    "AgeCategory": [
+      "Age 18 to 24",
+      "Age 25 to 29",
+      "Age 30 to 34",
+      "Age 35 to 39",
+      "Age 40 to 44",
+      "Age 45 to 49",
+      "Age 50 to 54",
+      "Age 55 to 59",
+      "Age 60 to 64",
+      "Age 65 to 69",
+      "Age 70 to 74",
+      "Age 75 to 79",
+      "Age 80 or older"
+    ],
+    "Sex": [
+      "Female",
+      "Male"
+    ],
+    "GeneralHealth": [
+      "Excellent",
+      "Fair",
+      "Good",
+      "Poor",
+      "Very good"
+    ],
+    "SmokerStatus": [
+      "Current smoker - now smokes every day",
+      "Current smoker - now smokes some days",
+      "Former smoker",
+      "Never smoked"
+    ],
+    "PhysicalActivities": [
+      "No",
+      "Yes"
+    ],
+    "HadAngina": [
+      "0",
+      "1"
+    ],
+    "HadStroke": [
+      "0",
+      "1"
+    ],
+    "HadDiabetes": [
+      "0",
+      "1"
+    ],
+    "HadKidneyDisease": [
+      "0",
+      "1"
+    ],
+    "HadCOPD": [
+      "0",
+      "1"
+    ],
+    "DifficultyWalking": [
+      "0",
+      "1"
+    ]
+  },
+  "reference": {
+    "AgeCategory": "Age 65 to 69",
+    "Sex": "Female",
+    "GeneralHealth": "Very good",
+    "SmokerStatus": "Never smoked",
+    "PhysicalActivities": "Yes",
+    "HadAngina": "0",
+    "HadStroke": "0",
+    "HadDiabetes": "0",
+    "HadKidneyDisease": "0",
+    "HadCOPD": "0",
+    "DifficultyWalking": "0"
+  },
+  "threshold": 0.2436262998850417,
+  "metrics": {
+    "auc": 0.8843225057147073,
+    "ap": 0.4142166671264307,
+    "precision": 0.4492890995260663,
+    "recall": 0.5107758620689655,
+    "f1": 0.47806354009077157,
+    "brier": 0.03818310418913874,
+    "prevalence": 0.05322092706496337,
+    "matrix": [
+      [
+        63711,
+        2324
+      ],
+      [
+        1816,
+        1896
+      ]
+    ]
+  },
+  "splits": {
+    "train": {
+      "n": 252511,
+      "states": [
+        "Alabama",
+        "Alaska",
+        "Arizona",
+        "California",
+        "Delaware",
+        "District of Columbia",
+        "Florida",
+        "Guam",
+        "Illinois",
+        "Indiana",
+        "Kentucky",
+        "Maine",
+        "Maryland",
+        "Massachusetts",
+        "Michigan",
+        "Minnesota",
+        "Mississippi",
+        "Missouri",
+        "Montana",
+        "Nebraska",
+        "Nevada",
+        "New York",
+        "North Carolina",
+        "North Dakota",
+        "Ohio",
+        "Oklahoma",
+        "Oregon",
+        "Pennsylvania",
+        "Puerto Rico",
+        "South Carolina",
+        "Utah",
+        "Washington",
+        "West Virginia",
+        "Wyoming"
+      ]
+    },
+    "validation": {
+      "n": 68092,
+      "states": [
+        "Connecticut",
+        "Georgia",
+        "Iowa",
+        "New Hampshire",
+        "New Jersey",
+        "Rhode Island",
+        "South Dakota",
+        "Texas",
+        "Vermont"
+      ]
+    },
+    "test": {
+      "n": 69747,
+      "states": [
+        "Arkansas",
+        "Colorado",
+        "Hawaii",
+        "Idaho",
+        "Kansas",
+        "Louisiana",
+        "New Mexico",
+        "Tennessee",
+        "Virgin Islands",
+        "Virginia",
+        "Wisconsin"
+      ]
+    }
+  },
+  "sha256": "9c5be2d641c60b63d395cb374581e4a691dbfe3cf0258dc437535b79e7a30a79",
+  "members": [
+    "LightGBM",
+    "CatBoost"
+  ],
+  "table_sha256": "21dc85faab1a92462a35ecf5c42bb8692ff2fa6a9cedb647e7e1dd65924c631d"
+}

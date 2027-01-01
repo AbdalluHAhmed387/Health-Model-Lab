@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Health Model Lab · Simulation lab</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="studio.css"><script src="brand.js" defer></script>
+<header><div class="wrap"><strong id="brand"></strong>
+<nav><button class="active">Simulator</button><button>Analytics</button><button>Models</button><button>Monitoring</button></nav><a href="heart.html">Heart survey ↗</a></div></header>
+<main class="wrap">
+
+<div class="line intro"><h1>Patient simulator</h1><button id="language">شرح بالعربي</button></div><p>Change a fictional profile to explore model scores and length of stay. Synthetic data only.</p>
+<div id="error" role="alert"></div>
+<section class="layout"><form id="sim"><div class="line"><h2>Profile inputs</h2><button id="next" type="button">↻ &nbsp; Next profile</button></div><p id="simNote"></p><div id="entry"></div>
+<button class="primary">Run simulation</button></form>
+<aside aria-live="polite"><div class="dark"><svg class="wave" viewBox="0 0 440 145" aria-hidden="true"></svg><div id="pred">Loading models…</div></div>
+<article><div class="line"><h2>Feature impact</h2><select id="task" aria-label="Explain output"><option value="condition">Condition</option><option value="stay">Stay</option></select></div><label class="technical"><input id="technical" type="checkbox"><span id="technicalLabel"></span></label><p id="unit"></p><div id="importance"></div></article></aside></section>
+<section hidden><article><h2>Explore the generated data</h2><p>25,500 labeled records · 4,500 missing labels. Select a field to compare raw group averages or counts.</p><select id="variable" aria-label="Measure"></select><div id="bars"></div><h3>Missing values</h3><div id="missing"></div></article></section>
+<section hidden><article><h2>Model comparison</h2><p>A check marks the best score on the validation sample. Macro F1 balances missed cases and false matches, giving each label equal weight. Higher is better. MAE is the average number of days the estimate was off. Lower is better.</p><div id="comparison"></div><h3>Generalization check</h3><p>Fresh data uses a different random seed. The stress test brings group averages closer together and adds noise. Neither test uses real patients.</p><div id="stress"></div><h3>Where classification fails</h3><p id="confusion"></p><select id="actual" aria-label="Actual label"></select><div id="errors"></div></article></section>
+<section hidden><article><div class="line"><h2>Have the inputs changed?</h2><button id="refresh">Refresh</button></div><p>Compare the latest simulations with the synthetic training sample. Automatic examples are excluded.</p><div id="drift"></div></article></section><footer>Simulation only · No diagnosis or treatment guidance. <a href="/docs">API docs ↗</a> <a href="https://www.kaggle.com/datasets/abdallaahmed77/healthcare-risk-factors-dataset">Dataset ↗</a></footer>
+</main><dialog id="guide"></dialog><script src="guide.js"></script><script src="lab.js"></script></html>

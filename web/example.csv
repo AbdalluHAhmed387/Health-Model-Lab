@@ -1,0 +1,3 @@
+AgeCategory,Sex,GeneralHealth,SmokerStatus,PhysicalActivities,HadAngina,HadStroke,HadDiabetes,HadKidneyDisease,HadCOPD,DifficultyWalking
+Age 40 to 44,Female,Very good,Never smoked,Yes,0,0,0,0,0,0
+Age 70 to 74,Male,Fair,Former smoker,No,1,0,1,0,0,1

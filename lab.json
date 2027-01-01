@@ -1,0 +1,381 @@
+{
+  "fields": [
+    "Age",
+    "Glucose",
+    "Blood Pressure",
+    "BMI",
+    "Oxygen Saturation",
+    "Cholesterol",
+    "Triglycerides",
+    "HbA1c",
+    "Smoking",
+    "Alcohol",
+    "Physical Activity",
+    "Diet Score",
+    "Family History",
+    "Stress Level",
+    "Sleep Hours"
+  ],
+  "medians": {
+    "Age": 56.0,
+    "Glucose": 110.56,
+    "Blood Pressure": 138.25,
+    "BMI": 28.07,
+    "Oxygen Saturation": 95.3,
+    "Cholesterol": 211.68,
+    "Triglycerides": 173.13,
+    "HbA1c": 5.98,
+    "Smoking": 0.0,
+    "Alcohol": 0.0,
+    "Physical Activity": 3.6,
+    "Diet Score": 3.79,
+    "Family History": 0.0,
+    "Stress Level": 5.9,
+    "Sleep Hours": 6.25
+  },
+  "missing": {
+    "Age": 4500,
+    "Gender": 4500,
+    "Medical Condition": 4500,
+    "Glucose": 4500,
+    "Blood Pressure": 4500,
+    "BMI": 0,
+    "Oxygen Saturation": 0,
+    "LengthOfStay": 0,
+    "Cholesterol": 0,
+    "Triglycerides": 0,
+    "HbA1c": 0,
+    "Smoking": 0,
+    "Alcohol": 0,
+    "Physical Activity": 0,
+    "Diet Score": 0,
+    "Family History": 0,
+    "Stress Level": 0,
+    "Sleep Hours": 0,
+    "random_notes": 0,
+    "noise_col": 0
+  },
+  "counts": {
+    "Hypertension": 7120,
+    "Diabetes": 6417,
+    "Obesity": 3857,
+    "Healthy": 3039,
+    "Asthma": 2037,
+    "Arthritis": 1796,
+    "Cancer": 1234
+  },
+  "means": {
+    "Age": {
+      "Arthritis": 69.75,
+      "Asthma": 34.16,
+      "Cancer": 55.26,
+      "Diabetes": 57.13,
+      "Healthy": 43.43,
+      "Hypertension": 64.68,
+      "Obesity": 44.63
+    },
+    "Glucose": {
+      "Arthritis": 99.91,
+      "Asthma": 100.13,
+      "Cancer": 109.38,
+      "Diabetes": 180.14,
+      "Healthy": 94.57,
+      "Hypertension": 109.99,
+      "Obesity": 105.29
+    },
+    "Blood Pressure": {
+      "Arthritis": 135.3,
+      "Asthma": 124.74,
+      "Cancer": 130.96,
+      "Diabetes": 139.92,
+      "Healthy": 120.1,
+      "Hypertension": 160.1,
+      "Obesity": 134.65
+    },
+    "BMI": {
+      "Arthritis": 26.92,
+      "Asthma": 25.04,
+      "Cancer": 26.03,
+      "Diabetes": 29.09,
+      "Healthy": 23.89,
+      "Hypertension": 28.06,
+      "Obesity": 35.15
+    },
+    "Oxygen Saturation": {
+      "Arthritis": 96.06,
+      "Asthma": 90.01,
+      "Cancer": 92.98,
+      "Diabetes": 94.97,
+      "Healthy": 96.96,
+      "Hypertension": 94.99,
+      "Obesity": 96.0
+    },
+    "Cholesterol": {
+      "Arthritis": 209.71,
+      "Asthma": 200.94,
+      "Cancer": 215.2,
+      "Diabetes": 209.73,
+      "Healthy": 179.15,
+      "Hypertension": 230.44,
+      "Obesity": 220.6
+    },
+    "Triglycerides": {
+      "Arthritis": 169.57,
+      "Asthma": 160.61,
+      "Cancer": 170.97,
+      "Diabetes": 179.23,
+      "Healthy": 129.72,
+      "Hypertension": 189.22,
+      "Obesity": 201.43
+    },
+    "HbA1c": {
+      "Arthritis": 5.68,
+      "Asthma": 5.51,
+      "Cancer": 5.94,
+      "Diabetes": 8.01,
+      "Healthy": 5.19,
+      "Hypertension": 5.81,
+      "Obesity": 6.01
+    },
+    "Smoking": {
+      "Arthritis": 0.2,
+      "Asthma": 0.31,
+      "Cancer": 0.5,
+      "Diabetes": 0.21,
+      "Healthy": 0.11,
+      "Hypertension": 0.41,
+      "Obesity": 0.24
+    },
+    "Alcohol": {
+      "Arthritis": 0.21,
+      "Asthma": 0.13,
+      "Cancer": 0.3,
+      "Diabetes": 0.2,
+      "Healthy": 0.15,
+      "Hypertension": 0.3,
+      "Obesity": 0.3
+    },
+    "Physical Activity": {
+      "Arthritis": 2.97,
+      "Asthma": 4.92,
+      "Cancer": 4.03,
+      "Diabetes": 2.98,
+      "Healthy": 6.99,
+      "Hypertension": 4.03,
+      "Obesity": 1.99
+    },
+    "Diet Score": {
+      "Arthritis": 3.97,
+      "Asthma": 5.01,
+      "Cancer": 3.97,
+      "Diabetes": 3.01,
+      "Healthy": 7.01,
+      "Hypertension": 3.99,
+      "Obesity": 3.01
+    },
+    "Family History": {
+      "Arthritis": 0.4,
+      "Asthma": 0.3,
+      "Cancer": 0.28,
+      "Diabetes": 0.59,
+      "Healthy": 0.19,
+      "Hypertension": 0.5,
+      "Obesity": 0.39
+    },
+    "Stress Level": {
+      "Arthritis": 4.99,
+      "Asthma": 6.01,
+      "Cancer": 7.97,
+      "Diabetes": 6.02,
+      "Healthy": 4.0,
+      "Hypertension": 7.01,
+      "Obesity": 5.0
+    },
+    "Sleep Hours": {
+      "Arthritis": 6.52,
+      "Asthma": 5.51,
+      "Cancer": 5.48,
+      "Diabetes": 6.02,
+      "Healthy": 7.52,
+      "Hypertension": 5.98,
+      "Obesity": 6.52
+    },
+    "LengthOfStay": {
+      "Arthritis": 3.48,
+      "Asthma": 3.97,
+      "Cancer": 12.96,
+      "Diabetes": 5.52,
+      "Healthy": 1.49,
+      "Hypertension": 4.01,
+      "Obesity": 3.51
+    }
+  },
+  "splits": [
+    19200,
+    4800,
+    6000
+  ],
+  "condition": {
+    "selected": "LGBM-7-100-0.1",
+    "validation": {
+      "Linear": {
+        "macroF1": 0.8124467146327266,
+        "accuracy": 0.8659259259259259
+      },
+      "Forest": {
+        "macroF1": 0.8040029803350722,
+        "accuracy": 0.8681481481481481
+      },
+      "LGBM-7-100-0.1": {
+        "macroF1": 0.8428947035099176,
+        "accuracy": 0.885432098765432
+      },
+      "LGBM-15-120-0.06": {
+        "macroF1": 0.842450254808666,
+        "accuracy": 0.8851851851851852
+      },
+      "LGBM-31-100-0.06": {
+        "macroF1": 0.8384863811674476,
+        "accuracy": 0.8834567901234568
+      },
+      "LGBM-15-180-0.04": {
+        "macroF1": 0.8387502633940045,
+        "accuracy": 0.8834567901234568
+      }
+    },
+    "trainN": 16310,
+    "valN": 4050,
+    "testN": 5140,
+    "test": {
+      "macroF1": 0.8260041368279778,
+      "accuracy": 0.8809338521400778
+    },
+    "fresh": {
+      "macroF1": 0.8243840654376672,
+      "accuracy": 0.8780392156862745
+    },
+    "shift": {
+      "macroF1": 0.7825974222909986,
+      "accuracy": 0.8435294117647059
+    },
+    "classes": [
+      "Arthritis",
+      "Asthma",
+      "Cancer",
+      "Diabetes",
+      "Healthy",
+      "Hypertension",
+      "Obesity"
+    ],
+    "matrix": [
+      [
+        226,
+        7,
+        7,
+        3,
+        0,
+        78,
+        30
+      ],
+      [
+        5,
+        348,
+        18,
+        1,
+        11,
+        18,
+        7
+      ],
+      [
+        8,
+        31,
+        115,
+        11,
+        1,
+        66,
+        4
+      ],
+      [
+        3,
+        1,
+        9,
+        1196,
+        0,
+        43,
+        14
+      ],
+      [
+        3,
+        9,
+        0,
+        0,
+        584,
+        2,
+        0
+      ],
+      [
+        46,
+        8,
+        22,
+        29,
+        0,
+        1370,
+        33
+      ],
+      [
+        23,
+        6,
+        6,
+        15,
+        0,
+        34,
+        689
+      ]
+    ]
+  },
+  "stay": {
+    "selected": "LGBM-31-100-0.06",
+    "validation": {
+      "Linear": {
+        "MAE": 1.6560671652444605,
+        "R2": 0.20007292943392785
+      },
+      "Forest": {
+        "MAE": 1.5504937521482332,
+        "R2": 0.3165444367808671
+      },
+      "LGBM-7-100-0.1": {
+        "MAE": 1.5703324311571925,
+        "R2": 0.29827771323060925
+      },
+      "LGBM-15-120-0.06": {
+        "MAE": 1.5463737498031571,
+        "R2": 0.32989241031336236
+      },
+      "LGBM-31-100-0.06": {
+        "MAE": 1.5285949962580812,
+        "R2": 0.34843415261340993
+      },
+      "LGBM-15-180-0.04": {
+        "MAE": 1.5421727528785314,
+        "R2": 0.33059032047853043
+      }
+    },
+    "trainN": 19200,
+    "valN": 4800,
+    "testN": 6000,
+    "test": {
+      "MAE": 1.5451933816877772,
+      "R2": 0.3038361812994681
+    },
+    "fresh": {
+      "MAE": 1.5560138659162075,
+      "R2": 0.2994449345201826
+    },
+    "shift": {
+      "MAE": 1.601893787212979,
+      "R2": 0.2805010361638114
+    },
+    "baselineMAE": 1.8313333333333333
+  }
+}

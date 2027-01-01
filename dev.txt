@@ -1,0 +1,9 @@
+-r requirements.txt
+pandas==2.3.3
+numpy==2.6.0
+scikit-learn==1.7.2
+playwright==1.66.1
+xgboost==3.5.0
+catboost==1.2.10
+lightgbm==4.7.0
+mlflow-skinny==3.19.0

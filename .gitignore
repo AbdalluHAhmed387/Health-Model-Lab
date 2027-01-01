@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.sqlite*
+.env
+*.log
+Data_Heart_clean.csv
+
+mlruns/
+*.db
+*.sqlite*

@@ -1,0 +1,22 @@
+name: Integration
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install -r requirements.txt playwright==1.66.1
+      - run: python -m playwright install --with-deps chromium
+      - run: |
+          python -m uvicorn main:app --port 8746 &
+          trap 'kill $!' EXIT
+          curl --retry 12 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:8746/ >/dev/null
+          python -m unittest -v test_api test_model test_lab
+          BROWSER=chromium python browser_test.py
